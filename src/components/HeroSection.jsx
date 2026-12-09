@@ -1,6 +1,7 @@
 import { Download } from 'lucide-react'
 import React from 'react'
 import hero from '../assets/hero1.jpeg'
+import resume from '../assets/resume.pdf'
 
 
 const HeroSection = () => {
@@ -65,7 +66,7 @@ const HeroSection = () => {
                                     <div className='download-loader
                                     text-white hidden'></div>
                                 </div>
-                                <a href='/resume.pdf' download='Basanta_Resume.pdf'
+                                <a href={resume} download='Basanta_Resume.pdf'
                                 className='pl-2 text-primary'>
                                     Download Resume
                                 </a>
