@@ -53,7 +53,20 @@ const Header = () => {
     )
 
     return (
-        <header className="relative z-50 px-6 py-7">
+        <header className="relative z-50 px-6 py-7 bg-transparent overflow-hidden">
+
+            {/* Background Glow */}
+            <div className="absolute top-0 inset-x-0 h-64 flex items-start pointer-events-none -z-10">
+
+                <div className="h-24 w-2/3 bg-linear-to-br
+                from-[#0c7fac] blur-2xl opacity-30 dark:opacity-40">
+                </div>
+
+                <div className="h-20 w-3/4 bg-linear-to-r
+                from-[#289eff] opacity-30 dark:opacity-40 blur-2xl">
+                </div>
+
+            </div>
 
             {/* Main Header */}
             <div className="max-w-7xl mx-auto flex justify-between items-center">

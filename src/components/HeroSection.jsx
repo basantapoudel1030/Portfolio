@@ -87,7 +87,7 @@ const HeroSection = () => {
                                 className='px-6 md:px-7 py-3 rounded-full
                                 bg-primary text-white w-full sm:w-max
                                 flex justify-center hover:scale-105
-                                transition-all duration-300'
+                                transition-all duration-300 hover:cursor-pointer'
                             >
                                 Hire Me
                             </button>
@@ -101,7 +101,7 @@ const HeroSection = () => {
                                 flex justify-center items-center gap-2
                                 w-full sm:w-max text-primary
                                 hover:bg-primary hover:text-white
-                                transition-all duration-300'
+                                transition-all duration-300 '
                             >
 
                                 <Download size={18} />
@@ -128,7 +128,7 @@ const HeroSection = () => {
                         {/* Image Container */}
                         <div className='relative z-10 w-64 h-64
                         sm:w-80 sm:h-80 md:w-96 md:h-96
-                        lg:w-full lg:max-w-[420px]
+                        lg:w-full lg:max-w-105
                         p-2 border border-cyan-500 shadow-lg
                         rounded-[30%_70%_70%_30%/30%_30%_70%_70%]'>
 
